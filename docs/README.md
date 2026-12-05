@@ -1,42 +1,37 @@
-# React-JS docs
+# React-JS: documentation
 
-This folder documents the React-JS repository. The repo is a collection of
-independent practice projects, from static HTML pages to a full-stack
-NestJS and React exercise. Start with the architecture overview, then read the
-ADRs for the reasons behind the main choices.
+This folder documents the React-JS repository. The repository is a collection of independent practice
+projects, from static HTML pages to a full-stack exercise with a NestJS backend, a Vite and React
+frontend and a MySQL database. The main technologies are React 19, Create React App, Vite, NestJS 10,
+TypeORM and MySQL 8.0.
 
-Last reviewed: 2026-12-05
+## The five pillars
 
-## What is in this folder
+| # | Pillar | What it answers | Start here |
+|---|--------|-----------------|------------|
+| 1 | Docs as Code | How these docs are written, reviewed and kept current | [01-docs-as-code](01-docs-as-code/README.md) |
+| 2 | arc42 | The whole architecture, in 12 standard sections | [02-arc42](02-arc42/README.md) |
+| 3 | C4 model | Architecture diagrams: context, containers, components, code | [03-c4-model](03-c4-model/README.md) |
+| 4 | ADR (MADR) | Why each significant technical decision was made | [04-adr](04-adr/README.md) |
+| 5 | RTM | Requirement, design, code and test, and the gaps | [05-rtm](05-rtm/README.md) |
 
-| Folder | Holds | Start here |
-|--------|-------|------------|
-| [architecture/](architecture/README.md) | arc42 architecture documentation, 12 sections | [arc42 index](architecture/README.md) |
-| [adr/](adr/README.md) | Architecture Decision Records (Nygard format) | [ADR index](adr/README.md) |
-| [requirements/](requirements/traceability-matrix.md) | Requirements traceability matrix (RTM) | [traceability matrix](requirements/traceability-matrix.md) |
+## Where to start
 
-The repo root also has `ARCHITECTURE.md` and `CLAUDE.md`. They are notes
-written before this docs set. They are not part of `docs/`, and this set did
-not change them.
+| You are... | Read |
+|------------|------|
+| New to the repository | [arc42 §1 Introduction](02-arc42/01-introduction-and-goals.md), then [C4 Level 1](03-c4-model/01-system-context.md) and [Level 2](03-c4-model/02-container.md) |
+| About to change the code | [Docs as Code guide](01-docs-as-code/README.md) and [ADR index](04-adr/README.md) |
+| Reviewing or testing | [Traceability matrix](05-rtm/README.md), especially its [gaps](05-rtm/README.md#gaps) |
+| Running the full-stack exercise | [arc42 §7 Deployment view](02-arc42/07-deployment-view.md) |
 
-## Docs as code
+## Other documentation
 
-These rules apply to every change in this repo:
+- `docs/` holds no other files. The earlier layout's files were moved into the numbered folders.
+- Outside `docs/`, the repository keeps its own notes, which this docs set does not change: the root [README.md](../README.md), the root [ARCHITECTURE.md](../ARCHITECTURE.md) (an earlier layout note), `CLAUDE.md`, `Instruction.md`, and the notes in the root folder such as `HTML.md`, `JS_Refresher.md`, `my-app.md`, `portal.aiub.md`, `todolist.md` and `Jubayer-*.md`. Each project folder has its own README.
 
-1. Docs live in the repo, next to the code they describe.
-2. Docs are Markdown. Diagrams are Mermaid, so they render on GitHub.
-3. A change to the code and the docs it affects go in the same pull request.
-4. A new architectural decision gets a new ADR in [adr/](adr/README.md).
-   Never rewrite an accepted ADR. Write a new ADR that supersedes it, and
-   change the old status to `superseded by ADR-NNNN`.
-5. Every new requirement gets a row in the
-   [traceability matrix](requirements/traceability-matrix.md).
-6. Every path written in a backticked code span must exist in the repo.
-7. Do not put secrets, real credentials or personal data in docs.
-   Name environment variables, but never write their values.
+## Status
 
-## How this set was made
-
-The docs were reconstructed from the code on 2026-12-05. Ask the repo owner
-before you trust a statement marked `(inferred)`. Those statements come from
-the code and config, not from a written decision.
+| Generated | Commit | Scope |
+|-----------|--------|-------|
+| 2026-12-06 | `8f7c855d` | Migrated the 2026-12-05 docs to the five pillars. Added ADR-0007, FR-21 and NFR-07. The code is unchanged since `f1a2bb5d`. |
+| 2026-12-05 | `8f7c855d` | First docs, in the older layout (arc42 in `docs/architecture/`, ADRs in `docs/adr/`, RTM in `docs/requirements/`). |
