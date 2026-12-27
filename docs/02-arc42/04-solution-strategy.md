@@ -6,8 +6,8 @@ The table lists the main choices. Each one links to its ADR, and the C4 diagrams
 | Goal or problem | Approach | Decision |
 |-----------------|----------|----------|
 | Keep each project runnable alone | One folder per project, each with its own manifest and lock file, and no root manifest. | [ADR-0002](../04-adr/0002-independent-projects-without-root-manifest.md) |
-| Give beginners a simple start | Create React App (`react-scripts` 5.0.1) for `my-app`, `todolist` and `portal.aiub`. | [ADR-0003](../04-adr/0003-create-react-app-for-practice-apps.md) |
-| Fast frontend with one origin in development | Vite 5, React 19 and TypeScript (strict). The Vite dev server proxies `/api` to port 3001. | [ADR-0004](../04-adr/0004-vite-react-typescript-for-full-stack-frontend.md) |
+| Give beginners a simple start | Vite 8 with the same scripts for `my-app`, `todolist` and `portal.aiub`. | [ADR-0008](../04-adr/0008-vite-for-practice-apps.md) |
+| Fast frontend with one origin in development | Vite 8, React 19 and TypeScript (strict). The Vite dev server proxies `/api` to port 3001. | [ADR-0004](../04-adr/0004-vite-react-typescript-for-full-stack-frontend.md) |
 | Backend required by the brief | NestJS 11 with TypeORM and `mysql2` on MySQL. | [ADR-0005](../04-adr/0005-nestjs-typeorm-mysql-backend.md) |
 | Same database on every machine | MySQL 8.0 in Docker Compose, with seed SQL on first start. | [ADR-0006](../04-adr/0006-mysql-in-docker-compose-for-local-development.md) |
 | AI chat without a server | The chat box calls the OpenRouter API from the browser. | [ADR-0007](../04-adr/0007-call-the-ai-chat-api-from-the-browser.md) |
@@ -21,4 +21,4 @@ The table lists the main choices. Each one links to its ADR, and the C4 diagrams
 - **Backend baseline:** `helmet()` and CORS are set in the bootstrap code. See [§8](08-crosscutting-concepts.md).
 - **Secrets:** the strategy does not yet meet this goal. The database passwords are in code and the AI key is in the browser bundle. See [§11](11-risks-and-technical-debt.md).
 
-**Evidence:** `ARCHITECTURE.md`, `Jubayer task/src/vite.config.ts`, `Jubayer task/server/src/main.ts`, `my-app/src/components/ChatBox.js`, and the ADR files listed above
+**Evidence:** `ARCHITECTURE.md`, `Jubayer task/src/vite.config.ts`, `Jubayer task/server/src/main.ts`, `my-app/src/components/ChatBox.jsx`, and the ADR files listed above

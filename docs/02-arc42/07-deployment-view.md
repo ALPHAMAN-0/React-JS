@@ -11,9 +11,9 @@ write this page.
 
 | Project | Build | Run for development | Run after build |
 |---------|-------|---------------------|-----------------|
-| `my-app` | `npm run build` (react-scripts) | `npm start`, port 3000 | Not defined. A static file server is needed and is not in the repo. |
-| `todolist` | `npm run build` | `npm start`, port 3000 | Not defined |
-| `portal.aiub` | `npm run build` | `npm start`, port 3000 | Not defined |
+| `my-app` | `npm run build` (vite build, output in `build/`) | `npm start`, port 3000 | `npm run preview` shows the build on this machine |
+| `todolist` | `npm run build` | `npm start`, port 3000 | `npm run preview` |
+| `portal.aiub` | `npm run build` | `npm start`, port 3000 | `npm run preview` |
 | `Jubayer task/src` | `npm run build` (vite build) | `npm run dev`, port 3000 | `npm start` runs `vite preview` |
 | `Jubayer task/server` | `npm run build` (nest build) | `npm run start:dev`, port 3001 | `npm run start:prod` runs `node dist/main` |
 | `Jubayer task/db` | Docker builds the image from `Jubayer task/db/docker/Dockerfile` | `docker-compose up -d` | Not applicable: the database runs as a container |
@@ -24,7 +24,7 @@ Run order for the full-stack exercise, from the root README and `Jubayer task/RE
 2. Start the backend from `Jubayer task/server` with `npm run start:dev`.
 3. Start the frontend from `Jubayer task/src` with `npm run dev`.
 
-Node.js is required. The root README says v16 or higher and the full-stack README says v20.x (R-11).
+Node.js is required. The root README asks for the latest v22 or v24, and the full-stack README says v20.x (R-11).
 
 ## Environments
 
@@ -35,7 +35,7 @@ staging or production environment is defined.
 
 | Environment variable | Purpose | Required |
 |----------------------|---------|----------|
-| `REACT_APP_OPENROUTER_API_KEY` | The OpenRouter key for the chat box in `my-app`. Create React App puts it into the browser bundle at build time (R-01). | Only for the chat box |
+| `REACT_APP_OPENROUTER_API_KEY` | The OpenRouter key for the chat box in `my-app`. Vite puts it into the browser bundle at build time, because `my-app/vite.config.js` sets `envPrefix` to `REACT_APP_` (R-01). | Only for the chat box |
 
 The database settings are not in environment variables. `Jubayer task/server/src/app.module.ts` sets the
 host, port, user, password and database name. `Jubayer task/db/docker-compose.yml` sets the matching MySQL
@@ -53,4 +53,4 @@ any shared use (R-02). The values are not written in these docs.
 
 No Dockerfile exists for the backend, the frontend or the practice apps.
 
-**Evidence:** `Jubayer task/db/docker-compose.yml`, `Jubayer task/db/docker/Dockerfile`, `Jubayer task/db/.gitignore`, `Jubayer task/server/package.json`, `Jubayer task/src/package.json`, `my-app/package.json`, `my-app/src/components/ChatBox.js`, `README.md`, `Jubayer task/README.md`
+**Evidence:** `Jubayer task/db/docker-compose.yml`, `Jubayer task/db/docker/Dockerfile`, `Jubayer task/db/.gitignore`, `Jubayer task/server/package.json`, `Jubayer task/src/package.json`, `my-app/package.json`, `my-app/src/components/ChatBox.jsx`, `README.md`, `Jubayer task/README.md`

@@ -42,7 +42,7 @@ function ChatBox({ isOpen, onClose, isDark }) {
   }, [messages]);
 
   const sendToAI = async (userText) => {
-    const API_KEY = process.env.REACT_APP_OPENROUTER_API_KEY;
+    const API_KEY = import.meta.env.REACT_APP_OPENROUTER_API_KEY;
 
     // Build messages array with conversation history (includes system prompt)
     const apiMessages = [

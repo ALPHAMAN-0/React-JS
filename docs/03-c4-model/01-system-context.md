@@ -47,4 +47,4 @@ flowchart TB
 
 Note: the chat call is made from the browser, not from a server. See [ADR-0007](../04-adr/0007-call-the-ai-chat-api-from-the-browser.md).
 
-**Evidence:** `README.md`, `my-app/src/components/ChatBox.js`, `my-app/public/index.html`, `Jubayer task/README.md`
+**Evidence:** `README.md`, `my-app/src/components/ChatBox.jsx`, `my-app/index.html`, `Jubayer task/README.md`

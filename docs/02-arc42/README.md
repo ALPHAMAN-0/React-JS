@@ -2,7 +2,7 @@
 
 This folder describes the architecture of the React-JS repository in the 12 sections of the
 [arc42](https://arc42.org) template. The repository is a learning collection, not one product.
-It has three groups of code: static HTML demos, three Create React App projects (`my-app`,
+It has three groups of code: static HTML demos, three Vite practice apps (`my-app`,
 `todolist` and `portal.aiub`), and one full-stack exercise in `Jubayer task/` with a Vite and React
 frontend, a NestJS backend and a MySQL database. Each group has its own manifest and runs on its own.
 
@@ -13,7 +13,7 @@ frontend, a NestJS backend and a MySQL database. Each group has its own manifest
 | 1 | [Introduction and goals](01-introduction-and-goals.md) | A practice collection for React and full-stack wiring, with the main features of each folder and the quality goals. |
 | 2 | [Architecture constraints](02-architecture-constraints.md) | Runtime versions, fixed ports, the MySQL 8.0 requirement from the brief, and the folder conventions. |
 | 3 | [Context and scope](03-context-and-scope.md) | Learner and Reviewer as users, and the interfaces to the database, the AI API and the CDNs. |
-| 4 | [Solution strategy](04-solution-strategy.md) | One project per folder, Create React App for beginner apps, and Vite, NestJS and MySQL for the full-stack exercise. |
+| 4 | [Solution strategy](04-solution-strategy.md) | One project per folder, Vite for all React apps, and NestJS and MySQL for the full-stack exercise. |
 | 5 | [Building block view](05-building-block-view.md) | The groups of projects, and the blocks inside My App and the full-stack exercise. |
 | 6 | [Runtime view](06-runtime-view.md) | Four scenarios: the demo API call, backend start, the QR generator and a chat message. |
 | 7 | [Deployment view](07-deployment-view.md) | Development only. No hosting, no CI and no app Dockerfile. Build and run commands and the one environment variable. |

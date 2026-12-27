@@ -14,9 +14,9 @@ flowchart TB
 
     subgraph boundary ["React-JS Practice Collection [Software System]"]
         staticpages["<b>Static Pages</b><br/>[Container: HTML and JavaScript]<br/>Plain demos with no build step"]
-        myapp["<b>My App</b><br/>[Container: React 19, Create React App]<br/>Text tool, QR generator, theme and AI chat"]
-        starter["<b>Starter Apps</b><br/>[Container: React 19, Create React App]<br/>Default starter screens for todolist and portal.aiub"]
-        fe["<b>Full-stack Frontend</b><br/>[Container: React 19, Vite 5, TypeScript]<br/>Calls the demo API and shows the JSON reply"]
+        myapp["<b>My App</b><br/>[Container: React 19, Vite 8]<br/>Text tool, QR generator, theme and AI chat"]
+        starter["<b>Starter Apps</b><br/>[Container: React 19, Vite 8]<br/>Default starter screens for todolist and portal.aiub"]
+        fe["<b>Full-stack Frontend</b><br/>[Container: React 19, Vite 8, TypeScript]<br/>Calls the demo API and shows the JSON reply"]
         api["<b>Demo API</b><br/>[Container: NestJS 11, Node.js]<br/>Three demo routes, helmet and CORS on port 3001"]
         db[("<b>MySQL Database</b><br/>[Container: MySQL 8.0 in Docker]<br/>Test database on port 3306")]
     end
@@ -45,9 +45,9 @@ flowchart TB
 | Element | Type | Technology | Responsibility |
 |---------|------|------------|----------------|
 | Static Pages | Container | HTML, JavaScript | `HTML/index.html` (rate-limiter and queue demo), `JS Refresher/index.html`, and `portal.aiub/index.html` (a login page not wired to the React app). |
-| My App | Container | React 19, react-scripts 5.0.1 | Text tool, QR generator, dark and light theme, and a chat box. Source in `my-app/`. |
-| Starter Apps | Container | React 19, react-scripts 5.0.1 | `todolist/` and `portal.aiub/`. Both show the default Create React App screen. |
-| Full-stack Frontend | Container | React 19, Vite 5, TypeScript 5 | One screen that posts to `/api/postTest` on load and shows the JSON. Source in `Jubayer task/src/`. |
+| My App | Container | React 19, Vite 8 | Text tool, QR generator, dark and light theme, and a chat box. Source in `my-app/`. |
+| Starter Apps | Container | React 19, Vite 8 | `todolist/` and `portal.aiub/`. Both show the default React starter screen. |
+| Full-stack Frontend | Container | React 19, Vite 8, TypeScript 5 | One screen that posts to `/api/postTest` on load and shows the JSON. Source in `Jubayer task/src/`. |
 | Demo API | Container | NestJS 11, Express platform, TypeORM | Three demo routes and a TypeORM connection. Listens on port 3001. Source in `Jubayer task/server/src/`. |
 | MySQL Database | Container (data store) | MySQL 8.0 image | Local database `test`, with a seed table `test`. Source in `Jubayer task/db/`. |
 | OpenRouter Chat API | External system | HTTPS JSON API | AI chat completions. |
@@ -69,4 +69,4 @@ flowchart TB
 Starter Apps and Static Pages load no external service in their code. `portal.aiub/index.html` links
 two images that the repository does not contain.
 
-**Evidence:** `HTML/index.html`, `JS Refresher/index.html`, `portal.aiub/index.html`, `my-app/src/App.js`, `my-app/public/index.html`, `todolist/src/App.js`, `Jubayer task/src/vite.config.ts`, `Jubayer task/server/src/main.ts`, `Jubayer task/server/src/app.module.ts`, `Jubayer task/db/docker-compose.yml`
+**Evidence:** `HTML/index.html`, `JS Refresher/index.html`, `portal.aiub/index.html`, `my-app/src/App.jsx`, `my-app/index.html`, `todolist/src/App.jsx`, `Jubayer task/src/vite.config.ts`, `Jubayer task/server/src/main.ts`, `Jubayer task/server/src/app.module.ts`, `Jubayer task/db/docker-compose.yml`

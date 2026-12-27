@@ -15,15 +15,15 @@ The repository has no customers, no business process and no service level. The d
 ## Technical context
 
 The only runtime interactions inside the repository are in the full-stack exercise. The static pages
-and the Create React App projects run in the browser. Only `my-app` calls an external service: its chat
+and the practice apps run in the browser. Only `my-app` calls an external service: its chat
 box calls the OpenRouter chat API, and its page shell loads CSS and JavaScript from public CDNs.
 
 | Interface | Protocol / format | Channel | Used by | Source |
 |-----------|-------------------|---------|---------|--------|
 | `/api` routes (three demo routes) | HTTP, JSON | Browser to Demo API, through the Vite dev proxy | Full-stack Frontend | `Jubayer task/src/vite.config.ts`, `Jubayer task/server/src/app.controller.ts` |
 | Database connection | MySQL protocol, port 3306 | Demo API to MySQL Database (settings in code) | Demo API | `Jubayer task/server/src/app.module.ts` |
-| Chat completions | HTTPS, JSON, bearer key from `REACT_APP_OPENROUTER_API_KEY` | Browser to OpenRouter Chat API | My App (Chat Box) | `my-app/src/components/ChatBox.js` |
-| CSS and JavaScript files | HTTPS | Browser to Public CDNs (jsDelivr, cdnjs), with integrity hashes | My App (page shell) | `my-app/public/index.html` |
+| Chat completions | HTTPS, JSON, bearer key from `REACT_APP_OPENROUTER_API_KEY` | Browser to OpenRouter Chat API | My App (Chat Box) | `my-app/src/components/ChatBox.jsx` |
+| CSS and JavaScript files | HTTPS | Browser to Public CDNs (jsDelivr, cdnjs), with integrity hashes | My App (page shell) | `my-app/index.html` |
 
 Only the names of environment variables appear in this table, never their values.
 
@@ -33,4 +33,4 @@ Only the names of environment variables appear in this table, never their values
 
 **Out of scope:** a production hosting setup (none is defined), CI pipelines (none found), the external AI service, and the npm and Docker registries that the builds download from.
 
-**Evidence:** `my-app/src/components/ChatBox.js`, `my-app/public/index.html`, `Jubayer task/src/vite.config.ts`, `Jubayer task/server/src/app.module.ts`, `Jubayer task/server/src/app.controller.ts`
+**Evidence:** `my-app/src/components/ChatBox.jsx`, `my-app/index.html`, `Jubayer task/src/vite.config.ts`, `Jubayer task/server/src/app.module.ts`, `Jubayer task/server/src/app.controller.ts`
