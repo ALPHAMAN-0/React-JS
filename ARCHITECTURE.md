@@ -7,7 +7,7 @@ tags: [architecture, React-JS]
 - Plain HTML/JS demos (`HTML/`, `JS Refresher/`) — no build step.
 - React 19 via Create React App / `react-scripts 5.0.1` (`my-app/`, `todolist/`, `portal.aiub/`); `my-app` adds `react-router-dom`, `qrcode`.
 - `Jubayer task/src`: Vite + React 19 + TypeScript (`test-for-venturas`), `axios`, `react-router-dom`.
-- `Jubayer task/server`: NestJS 10 + TypeORM + `mysql2`; `Jubayer task/db`: MySQL via `docker-compose`.
+- `Jubayer task/server`: NestJS 11 + TypeORM + `mysql2`; `Jubayer task/db`: MySQL via `docker-compose`.
 
 ## 2. Directory map
 | path | what lives there |

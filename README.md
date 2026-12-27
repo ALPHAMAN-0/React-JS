@@ -38,7 +38,7 @@ flowchart TD
 
 ## Prerequisites
 
-- **Node.js** (v16 or higher) and **npm** installed
+- **Node.js** (v20.19 or higher) and **npm** installed
 - Basic understanding of HTML, CSS, and JavaScript
 - A code editor such as VS Code
 

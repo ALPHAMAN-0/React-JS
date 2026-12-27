@@ -14,3 +14,7 @@ yarn-error.log*
 .env.development.local
 .env.test.local
 .env.production.local
+
+# env files (never commit real values)
+.env*
+!.env.example

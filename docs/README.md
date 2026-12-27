@@ -2,7 +2,7 @@
 
 This folder documents the React-JS repository. The repository is a collection of independent practice
 projects, from static HTML pages to a full-stack exercise with a NestJS backend, a Vite and React
-frontend and a MySQL database. The main technologies are React 19, Create React App, Vite, NestJS 10,
+frontend and a MySQL database. The main technologies are React 19, Create React App, Vite, NestJS 11,
 TypeORM and MySQL 8.0.
 
 ## The five pillars
