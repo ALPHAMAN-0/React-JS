@@ -38,7 +38,7 @@ flowchart TB
 | Docker container | Deployment node | Docker Compose, service `test` | Runs the MySQL 8.0 image from `Jubayer task/db/docker-compose.yml`. |
 | Node.js processes | Deployment node | npm scripts | Run the Demo API and the Vite dev server. |
 | Demo API | Container instance | NestJS 11 | Listens on port 3001 in development. `npm run start:prod` runs the compiled file in `Jubayer task/server/dist`. |
-| Full-stack Frontend | Container instance | Vite 5 | Serves the app on port 3000 in development. `npm start` runs `vite preview`. |
+| Full-stack Frontend | Container instance | Vite 8 | Serves the app on port 3000 in development. `npm start` runs `vite preview`. |
 | MySQL Database | Container instance | MySQL 8.0 | Port 3306 published to the host. Data is kept in a git-ignored folder. |
 
 The React practice apps (`my-app`, `todolist`, `portal.aiub`) run the same way with `npm start` on

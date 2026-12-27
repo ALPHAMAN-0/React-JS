@@ -2,9 +2,10 @@
 
 No root manifest — this repo holds independent projects, each with its own `package.json`. `cd` into a project before running commands.
 
-## my-app / todolist / portal.aiub (CRA, react-scripts 5.0.1)
+## my-app / todolist / portal.aiub (Vite, Vitest)
 - Build: `npm run build`
 - Test: `npm test`
+- Lint: `npm run lint`
 - Start (dev): `npm start`
 (run from inside the respective project folder, e.g. `cd my-app`)
 
@@ -26,6 +27,6 @@ No root manifest — this repo holds independent projects, each with its own `pa
 ## Files worth reading first
 - README.md
 - Jubayer task/README.md
-- my-app/src/App.js
+- my-app/src/App.jsx
 
 Architecture: see ARCHITECTURE.md — read before structural changes

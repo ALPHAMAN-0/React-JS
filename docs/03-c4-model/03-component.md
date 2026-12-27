@@ -13,11 +13,11 @@ flowchart TB
     openrouter["<b>OpenRouter Chat API</b><br/>[External System]"]
 
     subgraph myappBoundary ["My App [Container: React 19]"]
-        shell["<b>App Shell</b><br/>[Component: React]<br/>Routes, dark or light state and chat toggle<br/>(src/App.js)"]
-        navbar["<b>Navbar</b><br/>[Component: React, Bootstrap]<br/>Links, Features menu and theme toggle<br/>(src/components/Navbar.js)"]
-        textTool["<b>Text Tool</b><br/>[Component: React]<br/>Text area and a capitalize-words button<br/>(src/components/Text.js)"]
-        qr["<b>QR Generator</b><br/>[Component: qrcode library]<br/>Makes a QR image from the shared text<br/>(src/components/QrGenerator.js)"]
-        chat["<b>Chat Box</b><br/>[Component: React, fetch]<br/>Sends messages and shows replies<br/>(src/components/ChatBox.js)"]
+        shell["<b>App Shell</b><br/>[Component: React]<br/>Routes, dark or light state and chat toggle<br/>(src/App.jsx)"]
+        navbar["<b>Navbar</b><br/>[Component: React, Bootstrap]<br/>Links, Features menu and theme toggle<br/>(src/components/Navbar.jsx)"]
+        textTool["<b>Text Tool</b><br/>[Component: React]<br/>Text area and a capitalize-words button<br/>(src/components/Text.jsx)"]
+        qr["<b>QR Generator</b><br/>[Component: qrcode library]<br/>Makes a QR image from the shared text<br/>(src/components/QrGenerator.jsx)"]
+        chat["<b>Chat Box</b><br/>[Component: React, fetch]<br/>Sends messages and shows replies<br/>(src/components/ChatBox.jsx)"]
     end
 
     browser -->|"Uses the page<br/>[HTTP]"| shell
@@ -40,11 +40,11 @@ flowchart TB
 
 | Element | Type | Technology | Responsibility |
 |---------|------|------------|----------------|
-| App Shell | Component | React, react-router-dom 7 | Holds the shared text and the theme state. Defines the `/` and `/qr-generator` routes. Source: `my-app/src/App.js`. |
-| Navbar | Component | React, Bootstrap | Links to Home and QR Generator, a Features dropdown and the theme toggle. The Features links all point to `/`. Source: `my-app/src/components/Navbar.js`. |
-| Text Tool | Component | React | A text area and a button that capitalizes the first letter of each word. Source: `my-app/src/components/Text.js`. |
-| QR Generator | Component | qrcode 1.5 (npm package) | Renders a QR image of the shared text with `QRCode.toDataURL`. Source: `my-app/src/components/QrGenerator.js`. |
-| Chat Box | Component | React, fetch | Keeps the message list and the conversation history, and calls the OpenRouter API. Source: `my-app/src/components/ChatBox.js`. |
+| App Shell | Component | React, react-router-dom 7 | Holds the shared text and the theme state. Defines the `/` and `/qr-generator` routes. Source: `my-app/src/App.jsx`. |
+| Navbar | Component | React, Bootstrap | Links to Home and QR Generator, a Features dropdown and the theme toggle. The Features links all point to `/`. Source: `my-app/src/components/Navbar.jsx`. |
+| Text Tool | Component | React | A text area and a button that capitalizes the first letter of each word. Source: `my-app/src/components/Text.jsx`. |
+| QR Generator | Component | qrcode 1.5 (npm package) | Renders a QR image of the shared text with `QRCode.toDataURL`. Source: `my-app/src/components/QrGenerator.jsx`. |
+| Chat Box | Component | React, fetch | Keeps the message list and the conversation history, and calls the OpenRouter API. Source: `my-app/src/components/ChatBox.jsx`. |
 
 ### Relationships
 
@@ -112,4 +112,4 @@ The `.js` files beside the `.ts` files in `Jubayer task/server/src` are compiled
 folder. The build writes to `Jubayer task/server/dist`. They are not part of this diagram. See
 [arc42 §5](../02-arc42/05-building-block-view.md) and R-06 in [arc42 §11](../02-arc42/11-risks-and-technical-debt.md).
 
-**Evidence:** `my-app/src/App.js`, `my-app/src/components/*.js`, `Jubayer task/server/src/*.ts`, `Jubayer task/server/src/entities/user.entity.ts`
+**Evidence:** `my-app/src/App.jsx`, `my-app/src/components/*.jsx`, `Jubayer task/server/src/*.ts`, `Jubayer task/server/src/entities/user.entity.ts`

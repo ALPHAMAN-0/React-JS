@@ -28,7 +28,7 @@ flowchart TD
 |--------|-------------|--------------|
 | `HTML/` | Basic HTML file for React integration | HTML fundamentals, script loading |
 | `JS Refresher/` | JavaScript refresher before diving into React | ES6+, modern JavaScript syntax |
-| `my-app/` | First React application (Create React App) | Components, JSX, project scaffolding |
+| `my-app/` | First React application (Vite) | Components, JSX, project scaffolding |
 | `todolist/` | Todo List application built with React | State management, event handling, CRUD operations |
 | `portal.aiub/` | AIUB Portal clone built with React | Component composition, styling, real-world UI |
 | `MCQ Practice/` | Multiple Choice Question practice app | Dynamic rendering, conditional logic |
@@ -38,7 +38,7 @@ flowchart TD
 
 ## Prerequisites
 
-- **Node.js** (v20.19 or higher) and **npm** installed
+- **Node.js** (the latest v22 or v24) and **npm** installed
 - Basic understanding of HTML, CSS, and JavaScript
 - A code editor such as VS Code
 
@@ -85,6 +85,6 @@ flowchart TD
 ## Resources
 
 - [React Official Documentation](https://react.dev/)
-- [Create React App](https://create-react-app.dev/)
-- [Vite](https://vitejs.dev/)
+- [Vite](https://vite.dev/)
+- [Vitest](https://vitest.dev/)
 - [NestJS Documentation](https://docs.nestjs.com/)

@@ -58,7 +58,7 @@ The text typed on the Home page is kept in the App Shell state. When the learner
 QR Generator makes a data URL from that text with the `qrcode` package and shows it. If no text is
 entered, it shows a short hint.
 
-Source: `my-app/src/App.js`, `my-app/src/components/Text.js`, `my-app/src/components/QrGenerator.js`.
+Source: `my-app/src/App.jsx`, `my-app/src/components/Text.jsx`, `my-app/src/components/QrGenerator.jsx`.
 
 ```mermaid
 sequenceDiagram
@@ -79,7 +79,7 @@ The Chat Box opens from a floating button. The message and the conversation hist
 chat API from the browser, with a bearer key from `REACT_APP_OPENROUTER_API_KEY`. The reply is added to
 the chat and to the history.
 
-Source: `my-app/src/components/ChatBox.js`.
+Source: `my-app/src/components/ChatBox.jsx`.
 
 ```mermaid
 sequenceDiagram
@@ -100,4 +100,4 @@ Behaviour notes (from the code):
 - Errors are shown in the chat as text. The request is not retried.
 - The key is read in the browser, so it is part of the page's JavaScript bundle (R-01 in [§11](11-risks-and-technical-debt.md)).
 
-**Evidence:** `Jubayer task/src/App.tsx`, `Jubayer task/src/vite.config.ts`, `Jubayer task/server/src/main.ts`, `Jubayer task/server/src/app.module.ts`, `my-app/src/App.js`, `my-app/src/components/QrGenerator.js`, `my-app/src/components/ChatBox.js`
+**Evidence:** `Jubayer task/src/App.tsx`, `Jubayer task/src/vite.config.ts`, `Jubayer task/server/src/main.ts`, `Jubayer task/server/src/app.module.ts`, `my-app/src/App.jsx`, `my-app/src/components/QrGenerator.jsx`, `my-app/src/components/ChatBox.jsx`

@@ -13,7 +13,7 @@ group has a backend and a database, and the three parts connect over HTTP and Ty
 |----------------|----------------|-------------|
 | Static Pages | Plain HTML and JavaScript demos | `HTML/`, `JS Refresher/`, `portal.aiub/index.html` |
 | My App | React app with a text tool, QR generator, theme and chat | `my-app/` |
-| Starter Apps | Create React App starter screens | `todolist/`, `portal.aiub/` |
+| Starter Apps | React starter screens | `todolist/`, `portal.aiub/` |
 | Full-stack Frontend | Calls the API and shows the result | `Jubayer task/src/` |
 | Demo API | Demo API with three routes | `Jubayer task/server/` |
 | MySQL Database | Local MySQL with sample SQL | `Jubayer task/db/` |
@@ -22,17 +22,17 @@ The root README also lists an `MCQ Practice/` folder. It is not in the repositor
 
 ## Level 2: My App
 
-My App is the largest Create React App project. It has an app shell, a navigation bar, a text tool, a QR
+My App is the largest practice app. It has an app shell, a navigation bar, a text tool, a QR
 generator and a chat box. See [C4 Level 3: My App](../03-c4-model/03-component.md#my-app).
 
 | Building block | Responsibility | Source path |
 |----------------|----------------|-------------|
-| Entry | Mounts React in strict mode and calls `reportWebVitals()` with no handler, so it does nothing | `my-app/src/index.js` |
-| App Shell | Routes for Home and QR generator, dark or light state, chat toggle | `my-app/src/App.js` |
-| Navbar | Links, a Features dropdown whose links all point to `/`, theme toggle | `my-app/src/components/Navbar.js` |
-| Text Tool | Text area and a button that capitalizes the first letter of each word. The button says "Convert to Uppercase". | `my-app/src/components/Text.js` |
-| QR Generator | Renders a QR image of the shared text | `my-app/src/components/QrGenerator.js` |
-| Chat Box | Sends chat messages to the OpenRouter API and shows the replies | `my-app/src/components/ChatBox.js` |
+| Entry | Mounts React in strict mode and calls `reportWebVitals()` with no handler, so it does nothing | `my-app/src/index.jsx` |
+| App Shell | Routes for Home and QR generator, dark or light state, chat toggle | `my-app/src/App.jsx` |
+| Navbar | Links, a Features dropdown whose links all point to `/`, theme toggle | `my-app/src/components/Navbar.jsx` |
+| Text Tool | Text area and a button that capitalizes the first letter of each word. The button says "Convert to Uppercase". | `my-app/src/components/Text.jsx` |
+| QR Generator | Renders a QR image of the shared text | `my-app/src/components/QrGenerator.jsx` |
+| Chat Box | Sends chat messages to the OpenRouter API and shows the replies | `my-app/src/components/ChatBox.jsx` |
 
 ## Level 2: Full-stack exercise
 

@@ -9,7 +9,7 @@ Terms are sorted A to Z. Project names are the ones used in the repository.
 | C4 model | A set of diagrams at four zoom levels: context, container, component and code. See [03-c4-model](../03-c4-model/README.md). |
 | Chat Box | The AI chat panel in My App. It calls the OpenRouter API. |
 | Container (C4) | A part that runs or stores data on its own, such as a web app, an API or a database. It is not the same as a Docker container. |
-| Create React App (CRA) | A scaffold that builds React apps with `react-scripts`. Used by `my-app`, `todolist` and `portal.aiub`. |
+| Create React App (CRA) | An older tool that built React apps with `react-scripts`. `my-app`, `todolist` and `portal.aiub` used it until 2026-12-27. |
 | CORS | Cross-Origin Resource Sharing. The Demo API enables it so that browsers can call it. |
 | Demo API | The NestJS backend in `Jubayer task/server`, with three demo routes on port 3001. |
 | Docker Compose | The tool that starts the MySQL container from `Jubayer task/db/docker-compose.yml`. |
@@ -27,9 +27,9 @@ Terms are sorted A to Z. Project names are the ones used in the repository.
 | QR code | A square image that stores text. My App makes one from the shared text. |
 | Reviewer | The evaluator of the full-stack exercise. A role, not a person. |
 | RTM | Requirements traceability matrix. See [05-rtm](../05-rtm/README.md). |
-| Starter Apps | The `todolist` and `portal.aiub` projects. Both still show the default Create React App screen. |
+| Starter Apps | The `todolist` and `portal.aiub` projects. Both still show the default React starter screen. |
 | synchronize | A TypeORM option that changes the database schema to match the entities on start. |
 | TypeORM | The object-relational mapper used by the Demo API. |
 | Vite | The build tool and dev server used by the Full-stack Frontend. |
 
-**Evidence:** `README.md`, `Jubayer task/README.md`, `my-app/src/components/ChatBox.js`, `Jubayer task/server/src/app.module.ts`
+**Evidence:** `README.md`, `Jubayer task/README.md`, `my-app/src/components/ChatBox.jsx`, `Jubayer task/server/src/app.module.ts`
