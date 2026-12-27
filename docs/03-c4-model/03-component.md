@@ -65,7 +65,7 @@ flowchart TB
     fe["<b>Full-stack Frontend</b><br/>[Container: React, Vite]"]
     db[("<b>MySQL Database</b><br/>[Container: MySQL 8.0]")]
 
-    subgraph apiBoundary ["Demo API [Container: NestJS 10]"]
+    subgraph apiBoundary ["Demo API [Container: NestJS 11]"]
         bootstrap["<b>Bootstrap</b><br/>[Component: main.ts]<br/>Creates the app, sets helmet and CORS, listens on 3001"]
         module["<b>App Module</b><br/>[Component: TypeORM module]<br/>Connects to MySQL and registers the User entity"]
         controller["<b>App Controller</b><br/>[Component: NestJS controller]<br/>Three routes: GET hello, GET getTest, POST postTest"]

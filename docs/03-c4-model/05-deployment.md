@@ -11,7 +11,7 @@ flowchart TB
             dbI[("<b>MySQL Database</b><br/>[Container: MySQL 8.0]<br/>Port 3306 published to the host")]
         end
         subgraph nodeNode ["Node.js processes [Deployment node: npm scripts]"]
-            apiI["<b>Demo API</b><br/>[Container: NestJS 10]<br/>npm run start:dev, port 3001"]
+            apiI["<b>Demo API</b><br/>[Container: NestJS 11]<br/>npm run start:dev, port 3001"]
             feI["<b>Full-stack Frontend</b><br/>[Container: Vite dev server]<br/>npm run dev, port 3000"]
         end
     end
@@ -37,7 +37,7 @@ flowchart TB
 | Developer machine | Deployment node | Any machine with Node.js and Docker | Runs everything in this diagram. |
 | Docker container | Deployment node | Docker Compose, service `test` | Runs the MySQL 8.0 image from `Jubayer task/db/docker-compose.yml`. |
 | Node.js processes | Deployment node | npm scripts | Run the Demo API and the Vite dev server. |
-| Demo API | Container instance | NestJS 10 | Listens on port 3001 in development. `npm run start:prod` runs the compiled file in `Jubayer task/server/dist`. |
+| Demo API | Container instance | NestJS 11 | Listens on port 3001 in development. `npm run start:prod` runs the compiled file in `Jubayer task/server/dist`. |
 | Full-stack Frontend | Container instance | Vite 5 | Serves the app on port 3000 in development. `npm start` runs `vite preview`. |
 | MySQL Database | Container instance | MySQL 8.0 | Port 3306 published to the host. Data is kept in a git-ignored folder. |
 

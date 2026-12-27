@@ -17,7 +17,7 @@ flowchart TB
         myapp["<b>My App</b><br/>[Container: React 19, Create React App]<br/>Text tool, QR generator, theme and AI chat"]
         starter["<b>Starter Apps</b><br/>[Container: React 19, Create React App]<br/>Default starter screens for todolist and portal.aiub"]
         fe["<b>Full-stack Frontend</b><br/>[Container: React 19, Vite 5, TypeScript]<br/>Calls the demo API and shows the JSON reply"]
-        api["<b>Demo API</b><br/>[Container: NestJS 10, Node.js]<br/>Three demo routes, helmet and CORS on port 3001"]
+        api["<b>Demo API</b><br/>[Container: NestJS 11, Node.js]<br/>Three demo routes, helmet and CORS on port 3001"]
         db[("<b>MySQL Database</b><br/>[Container: MySQL 8.0 in Docker]<br/>Test database on port 3306")]
     end
 
@@ -48,7 +48,7 @@ flowchart TB
 | My App | Container | React 19, react-scripts 5.0.1 | Text tool, QR generator, dark and light theme, and a chat box. Source in `my-app/`. |
 | Starter Apps | Container | React 19, react-scripts 5.0.1 | `todolist/` and `portal.aiub/`. Both show the default Create React App screen. |
 | Full-stack Frontend | Container | React 19, Vite 5, TypeScript 5 | One screen that posts to `/api/postTest` on load and shows the JSON. Source in `Jubayer task/src/`. |
-| Demo API | Container | NestJS 10, Express platform, TypeORM | Three demo routes and a TypeORM connection. Listens on port 3001. Source in `Jubayer task/server/src/`. |
+| Demo API | Container | NestJS 11, Express platform, TypeORM | Three demo routes and a TypeORM connection. Listens on port 3001. Source in `Jubayer task/server/src/`. |
 | MySQL Database | Container (data store) | MySQL 8.0 image | Local database `test`, with a seed table `test`. Source in `Jubayer task/db/`. |
 | OpenRouter Chat API | External system | HTTPS JSON API | AI chat completions. |
 | Public CDNs | External system | jsDelivr, cdnjs | Bootstrap 5.3.8, Font Awesome 6.5.1 and a QR script. |

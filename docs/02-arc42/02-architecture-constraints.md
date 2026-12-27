@@ -14,7 +14,7 @@ This section lists the limits that the code and config set. Versions come from t
 | The three Create React App projects use `react-scripts` 5.0.1. | `my-app/package.json`, `todolist/package.json`, `portal.aiub/package.json` |
 | The React versions differ by project: `^19.0.0` (`Jubayer task/src`), `^19.1.1` (`my-app`), `^19.2.3` (`todolist`, `portal.aiub`). | The three `package.json` files |
 | The full-stack frontend uses TypeScript in strict mode. | `Jubayer task/src/tsconfig.json` |
-| The backend uses NestJS 10, TypeORM 0.3 and `mysql2`. | `Jubayer task/server/package.json` |
+| The backend uses NestJS 11, TypeORM 0.3 and `mysql2`. | `Jubayer task/server/package.json` |
 | The AI chat in `my-app` calls the OpenRouter API from the browser, and the model name is fixed in code (`deepseek/deepseek-chat`). | `my-app/src/components/ChatBox.js` |
 
 ## Organisational constraints

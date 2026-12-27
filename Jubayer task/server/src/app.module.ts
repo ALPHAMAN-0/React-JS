@@ -15,6 +15,9 @@ import { User } from './entities/user.entity';
       database: 'test',
       entities: [User],
       synchronize: true,
+      // The database runs on localhost without TLS, so mysql2 has to be allowed to
+      // ask the server for its public key (MySQL 8 caching_sha2_password login).
+      extra: { allowPublicKeyRetrieval: true },
     }),
     TypeOrmModule.forFeature([User]),
   ],

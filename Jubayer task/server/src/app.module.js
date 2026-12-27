@@ -56,6 +56,9 @@ var AppModule = function () {
                     database: 'test',
                     entities: [user_entity_1.User],
                     synchronize: true,
+                    // The database runs on localhost without TLS, so mysql2 has to be allowed to
+                    // ask the server for its public key (MySQL 8 caching_sha2_password login).
+                    extra: { allowPublicKeyRetrieval: true },
                 }),
                 typeorm_1.TypeOrmModule.forFeature([user_entity_1.User]),
             ],

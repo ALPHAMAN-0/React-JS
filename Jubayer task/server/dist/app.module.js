@@ -27,6 +27,7 @@ exports.AppModule = AppModule = __decorate([
                 database: 'test',
                 entities: [user_entity_1.User],
                 synchronize: true,
+                extra: { allowPublicKeyRetrieval: true },
             }),
             typeorm_1.TypeOrmModule.forFeature([user_entity_1.User]),
         ],
